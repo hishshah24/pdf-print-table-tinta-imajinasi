@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinta Imajinasi | Lilac Dreamy Shop</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="decor cloud-1">☁️</div>
+    <div class="decor cloud-2">☁️</div>
+    <div class="decor flower-1">🌸</div>
+    <div class="decor cage-1">🧺</div>
+
+    <div id="login-overlay" class="fixed inset-0 z-[100] flex items-center justify-center bg-indigo-50">
+        <div class="bg-white p-10 rounded-[50px] shadow-2xl text-center border-4 border-purple-200 max-w-sm">
+            <h2 class="font-fancy text-4xl text-purple-400 mb-4">Halo Cantik! 💜</h2>
+            <p class="text-gray-500 mb-6">Silakan masuk dengan akun Gmail kamu untuk melihat koleksi buku mewarnai.</p>
+            <button id="main-login-btn" class="btn-main w-full py-4 rounded-full font-bold">
+                Login with Gmail
+            </button>
+        </div>
+    </div>
+
+    <nav id="navbar" class="hidden sticky top-0 z-50 px-8 py-4 flex justify-between items-center shadow-sm">
+        <div class="logo text-3xl font-bold text-purple-400 font-fancy">Tinta Imajinasi</div>
+        <div class="flex items-center gap-6">
+            <a href="#" onclick="showPage('home')" class="nav-link font-semibold">Beranda</a>
+            <a href="#" onclick="showPage('katalog')" class="nav-link font-semibold">Katalog</a>
+            <button id="logout-btn" class="text-red-400 text-sm underline font-bold">Logout</button>
+        </div>
+    </nav>
+
+    <section id="page-home" class="hidden page-content min-h-screen flex flex-center flex-col items-center justify-center text-center p-6">
+        <div class="bg-white/50 backdrop-blur-md p-10 rounded-[60px] border-2 border-white">
+            <h1 class="text-7xl text-purple-500 mb-4 font-fancy">Kapas Ungu Mimpi</h1>
+            <p class="text-xl text-purple-800 max-w-2xl mx-auto mb-8">
+                Jelajahi 30 keajaiban dunia dalam genggaman. Buku mewarnai digital premium untuk imajinasi tanpa batas.
+            </p>
+            <button onclick="showPage('katalog')" class="btn-main px-10 py-4 rounded-full text-lg">Lihat Koleksi 🧺</button>
+        </div>
+    </section>
+
+    <section id="page-katalog" class="hidden page-content container mx-auto px-6 py-12">
+        <h2 class="text-5xl text-center text-purple-400 font-fancy mb-12">Katalog Mewarnai</h2>
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10">
+            </div>
+    </section>
+
+    <div id="floating-cart" class="fixed bottom-8 right-8 flex items-center gap-4 translate-x-[150%] transition-all duration-700 z-50">
+        <div class="cart-yellow-box p-4 rounded-[30px] shadow-xl border-2 border-yellow-300">
+            <div class="flex items-center gap-3">
+                <span class="text-2xl">🛒</span>
+                <div>
+                    <p id="cart-count" class="font-bold text-yellow-900 text-sm">0 Item</p>
+                    <button id="checkout-btn" class="text-xs bg-purple-400 text-white px-3 py-1 rounded-full mt-1">Checkout WA</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
