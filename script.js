@@ -5,10 +5,10 @@ let userEmail = "";
 
 // 30 Produk
 const products = [
-    { id: 1, title: "Dino Ungu Awan", theme: "Dinosaurus", img: "https://placehold.co/400x500/e3d5ff/7e57c2?text=Dino+Dreamy" },
-    { id: 2, title: "Kebun Jeruk Pastel", theme: "Buah", img: "https://placehold.co/400x500/fff3e0/fb8c00?text=Orange+Soft" },
-    { id: 3, title: "Bunga Kapas Lilac", theme: "Bunga", img: "https://placehold.co/400x500/f3e5f5/8e24aa?text=Flower+Purple" },
-    { id: 4, title: "Kucing Kapas", theme: "Hewan", img: "https://placehold.co/400x500/eceff1/455a64?text=Cat+Cloud" },
+    { id: 1, title: "Dino Ungu Awan", theme: "Dinosaurus", img: "https://cdn.phototourl.com/free/2026-05-07-87b58cfe-9faf-4d3d-9ba5-2c2199261b97.jpg" },
+    { id: 2, title: "Kebun Jeruk Pastel", theme: "Buah", img: "https://cdn.phototourl.com/free/2026-05-07-878b388d-f28e-473a-8380-e9d3d4212f59.jpg" },
+    { id: 3, title: "Bunga Kapas Lilac", theme: "Bunga", img: "https://cdn.phototourl.com/free/2026-05-07-08d5e29c-5e29-46d5-bf29-54d07794b633.jpg" },
+    { id: 4, title: "Kucing Kapas", theme: "Hewan", img: "https://cdn.phototourl.com/free/2026-05-07-8e46bce2-f879-4c84-b106-8c9af40c015c.jpg" },
     // Looping otomatis untuk sisa produk hingga 30
 ];
 
